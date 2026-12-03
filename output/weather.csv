@@ -1,0 +1,3 @@
+city,country,temperature,feels_like,humidity,wind_speed,precipitation,weather,weather_code,is_day,date_time,temperature_unit,wind_speed_unit
+Pune,India,22.5,24.4,70,2.6,0.0,Clear sky,0,0,2026-12-04T00:45,°C,km/h
+Latur,India,23.2,24.1,68,10.8,0.0,Clear sky,0,0,2026-12-04T00:45,°C,km/h

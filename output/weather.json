@@ -1,0 +1,32 @@
+[
+    {
+        "city": "Pune",
+        "country": "India",
+        "temperature": 22.5,
+        "feels_like": 24.4,
+        "humidity": 70,
+        "wind_speed": 2.6,
+        "precipitation": 0.0,
+        "weather": "Clear sky",
+        "weather_code": 0,
+        "is_day": 0,
+        "date_time": "2026-12-04T00:45",
+        "temperature_unit": "\u00b0C",
+        "wind_speed_unit": "km/h"
+    },
+    {
+        "city": "Latur",
+        "country": "India",
+        "temperature": 23.2,
+        "feels_like": 24.1,
+        "humidity": 68,
+        "wind_speed": 10.8,
+        "precipitation": 0.0,
+        "weather": "Clear sky",
+        "weather_code": 0,
+        "is_day": 0,
+        "date_time": "2026-12-04T00:45",
+        "temperature_unit": "\u00b0C",
+        "wind_speed_unit": "km/h"
+    }
+]
